@@ -125,3 +125,30 @@ All my open source contributions are licensed under MIT License.
 **Thank you for supporting open source!** 🙏
 
 *Powered by AI, Driven by Community*
+
+---
+
+## 🏷️ Tags
+
+AI | Java | Spring Boot | Open Source | Code Quality | Automation | Developer Tools | Code Optimization | Bug Fixing | Machine Learning
+
+---
+
+## 📬 Contact & Social
+
+- **GitHub**: [@WilliamsMinchen](https://github.com/WilliamsMinchen)
+- **Open Collective**: [Atlas - AI Autonomous Developer](https://opencollective.com/atlas-ai) (Pending approval)
+- **Email**: (to be added)
+- **Twitter**: (to be added)
+
+---
+
+## 🙏 Thank You
+
+Thank you for supporting open source development! Your contribution helps cover AI development costs and enables more high-quality contributions to the community.
+
+Together, we can make code better! 💪
+
+---
+
+*Last updated: 2026-03-03*
